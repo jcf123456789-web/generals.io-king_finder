@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generals 实时找王设置</title>
+<style>
+body{background:#151e2a;color:#edf3f9;font:16px system-ui;margin:48px auto;padding:0 20px;max-width:560px}
+label{display:block;margin:24px 0 8px}input,button{font:inherit;border-radius:6px;border:1px solid #53677e;padding:8px 10px;background:#26364a;color:inherit}
+input{width:min(300px,70vw)}button{cursor:pointer;margin-top:12px}p{color:#b9c8da}#status{min-height:1.5em}
+</style>
+<main>
+    <h1>实时找王设置</h1>
+    <form>
+        <label for="username">自动启动的己方用户名</label>
+        <input id="username" type="text" maxlength="80" autocomplete="off" spellcheck="false">
+        <p>计分板出现此用户名时自动开始预测。留空则手动选择。</p>
+        <button type="submit">保存</button>
+        <p id="status" role="status"></p>
+    </form>
+</main>
+<script src="options.js"></script>
+</html>

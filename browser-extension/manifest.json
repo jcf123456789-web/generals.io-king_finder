@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Generals 实时找王",
+  "version": "1.2.0",
+  "description": "根据当前 1v1 对战页面的可见棋盘，在本机生成实时找王热力图。",
+  "permissions": ["storage"],
+  "options_ui": {"page": "options.html", "open_in_tab": true},
+  "host_permissions": ["http://127.0.0.1:8768/*"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["https://generals.io/*", "https://www.generals.io/*"],
+    "js": ["content.js"]
+  }]
+}
